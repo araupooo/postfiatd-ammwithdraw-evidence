@@ -1,0 +1,254 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type37_and_ltamm_object",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_withdraw_mask_only",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_gate_either_amendment_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_no_mode_flag_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_lptoken_mode_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_forbidden_field_combinations_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_withdrawall_mode_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_one_asset_withdrawall_zero_amount_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_single_asset_mode_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_two_asset_mode_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_missing_required_fields_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_one_asset_lptoken_zero_amount_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_limit_lptoken_zero_amount_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_same_asset_pair_bad_tokens",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_amount_amount2_same_issue_bad_tokens",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_lpt_zero_or_negative_bad_tokens",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_amount_issue_not_in_pair_bad_tokens",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_amount_zero_single_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_amount2_and_eprice_zero_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_bad_currency_and_xrp_issuer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_amm_ter_no_amm",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_holds_error_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_empty_pool_tec_amm_empty",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_zero_reserve_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_amount_over_balance",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_require_auth_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_frozen_amm_or_individual",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_lp_held_zero_balance",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_lpt_issue_mismatch",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_lpt_over_held_invalid_tokens",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_eprice_issue_mismatch",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_withdrawall_checks_both_sides",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_dispatch_all_modes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_equal_proportional_payout_and_burn",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_equal_withdraw_all_pool",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_equal_adjusted_tokens_zero_fix_v13",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_equal_limit_amount_binds",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_equal_limit_amount2_binds",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_single_minimum_not_met_failed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_single_tokens_zero_fix_v13",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_withdraw_invalid_lpt_amounts",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_withdraw_one_side_pool_balance",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_withdraw_over_pool_balance",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_reserve_for_new_trustline_fix_v12",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_send_and_redeem_failure_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_delete_empty_and_incomplete",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_sandbox_applied_only_on_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_verify_adjust_only_lp_distance",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "6331b072383d5e38506cfb42cc589c3617bc9a89536bae511c026068c909f0a0",
+  "overall_pass": true,
+  "passed": 49,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 49
+}
