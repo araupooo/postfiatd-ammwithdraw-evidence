@@ -1,0 +1,4 @@
+# CI Evidence Archive
+Evidence `evidence/2026-12-25-ammwithdraw/` pinned postfiatorg/postfiatd `0085a1ff885d6a446369cf73a4430f75af22be55`. Workflows `.github/workflows/ci.yml` (harness, upstream pin, manifest, tamper detection, clean clone) and `.github/workflows/tamper-abort.yml` (expected-failure) are included in this repository.
+Local verification at commit `ab4bdc5d8bbfeb79cda5a5feeb9b59d40e737bd8`: harness 49/49 digest `6331b072383d5e38506cfb42cc589c3617bc9a89536bae511c026068c909f0a0`; clean clone of that commit re-ran the harness with the same digest and passed the manifest check (see `clean-clone-transcript.txt`); `sha256sum -c MANIFEST.sha256` passed for all 7 listed files; one-byte tamper of REPORT.md in a copy reported REPORT.md FAILED, remaining files OK, exited nonzero (exit 1). Pin-script grep anchors were verified against the pinned source tree before finalizing.
+Hosted verification: PLACEHOLDER
